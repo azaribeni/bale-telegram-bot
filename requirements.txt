@@ -1,0 +1,3 @@
+pyTelegramBotAPI==4.16.0
+balethon==0.4.0
+flask==3.0.0
